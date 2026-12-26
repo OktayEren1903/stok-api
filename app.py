@@ -176,6 +176,11 @@ def create_app(db_path=None):
     def boz_json(_error):
         return hata("Geçersiz istek", 400)
 
+    @app.errorhandler(OverflowError)
+    def id_cok_buyuk(_error):
+        # SQLite sınırını aşan id hiçbir kayda ait olamaz.
+        return hata("Ürün bulunamadı", 404)
+
     @app.errorhandler(404)
     def bulunamadi(_error):
         return hata("Bulunamadı", 404)

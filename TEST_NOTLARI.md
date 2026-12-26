@@ -4,6 +4,8 @@
 
 Gerçek sonuç: **10 passed in 0.42s**
 
+T8 ek kontrol: sunucu durdurulup yeniden başlatıldı (Claude ortamında, Python 3.12); eklenen kayıt GET ile 200 döndü.
+
 ## T1
 
 - **Girdi:** Boş veritabanında `GET /api/urunler`.
