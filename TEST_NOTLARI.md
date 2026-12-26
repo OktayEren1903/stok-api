@@ -2,9 +2,9 @@
 
 Çalıştırma komutu: `python -m pytest -q`
 
-Gerçek sonuç: **10 passed in 0.42s**
+Gerçek sonuç: **10 passed in 0.40s**
 
-T8 ek kontrol: sunucu durdurulup yeniden başlatıldı (Claude ortamında, Python 3.12); eklenen kayıt GET ile 200 döndü.
+T8 ek kontrol: sunucu durdurulup yeniden başlatıldı (Python 3.15.3); eklenen kayıt GET ile 200 döndü.
 
 ## T1
 
