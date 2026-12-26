@@ -62,7 +62,7 @@ def sql_like_oruntusu(query):
 
 def create_app(db_path=None):
     app = Flask(__name__)
-
+    app.json.ensure_ascii = False
     if db_path is None:
         db_path = os.path.join(app.instance_path, "stok.db")
 
